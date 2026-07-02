@@ -1,0 +1,88 @@
+
+*,
+*::before,
+*::after{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+img{
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+/* input,textarea,button do not inherit font style like other elements
+so they need explicit font styling */
+input,
+textarea,
+button{
+    font-family: inherit;
+    font-size: inherit;
+    line-height: inherit;
+}
+
+/* VARIABLES */
+:root {
+    /* Fonts */
+    --FF: 'Poppins', sans-serif;
+    --FF-HEADINGS: 'Poppins', sans-serif;
+    --FS:clamp(1.2rem,3vh, 1.5rem);
+   
+    /* colors */
+     --BGCOLOR:ORANGE;
+     --BGCOLOR-FADE: #f1cc9c;
+     --BGIMAGE:linear-gradient(to bottom,var(--BGCOLOR), var(--BGCOLOR-FADE));
+     --FONT-COLOR: #000;
+     --BODY-BGCOLOR: #f9f5f3;
+     --BORDER-COLOR: #333;
+     --HIGHLIGHT-COLOR: #056d1d;
+     --link-color
+     /* BORDERS */
+     --BORDERS : 5px solid var(--BORDER-COLOR);
+}
+/* UTILITY CLASSES */
+.offscreen{
+    position: absolute;
+    left: -1000px;
+}
+.nowrap{
+    white-space: nowrap;
+}
+.center{
+    text-align: center;
+}
+html{
+    scroll-behavior: smooth;
+    font-family: var(--FF);
+    font-size: var(--FS);
+    background-color: var(--BGCOLOR);
+    background-image: var(--BGIMAGE);
+}
+
+body{
+    background-color:var(--BODY-BGCOLOR);
+    color: var(--FONT-COLOR);
+    min-height: 100vh;
+    max-height: 800vh;
+    margin: 0 auto;
+    border-left: var(--BORDERS);
+    border-right: var(--BORDERS);
+    box-shadow: 0 0 10px var(--BORDERS);
+}
+
+h1,h2,h3{
+    font-family: var(--FF-HEADINGS);
+    letter-spacing: 0.1em;
+}
+h2,h3{
+    margin-bottom: .5em;
+    color: var(--HIGHLIGHT-COLOR);
+}
+P{
+    line-height: 1.5;
+}
+
+a:any-link{
+    text-decoration: none;
+    color: var(--FONT-COLOR);
+}
